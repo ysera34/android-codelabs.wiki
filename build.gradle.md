@@ -44,7 +44,7 @@ apply plugin: 'kotlin-android-extensions'
 android {
     compileSdkVersion 28
     defaultConfig {
-        applicationId "com.example.android"
+        applicationId "com.android.example"
         minSdkVersion 21
         targetSdkVersion 28
         versionCode 1
